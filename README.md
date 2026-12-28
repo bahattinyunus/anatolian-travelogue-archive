@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 <div align="center">
 
 <img src="assets/banner.jpg" alt="Dijital Seyyah — Anadolu Seyahatnamesi" width="100%" style="border-radius: 14px;" />
